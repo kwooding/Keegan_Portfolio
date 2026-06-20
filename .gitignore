@@ -1,0 +1,21 @@
+# Local tooling
+.claude/
+
+# Personal documents (not part of the site)
+*.pdf
+
+# Dependencies
+node_modules/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
+
+# Env
+.env
+.env.*
+.vercel
