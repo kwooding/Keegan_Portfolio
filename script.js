@@ -23,6 +23,8 @@ const SKILLS = {
     { name: "MongoDB", slug: "mongodb", color: "47A248" },
     { name: "PostgreSQL", slug: "postgresql", color: "4169E1" },
     { name: "Docker", slug: "docker", color: "2496ED" },
+    { name: "Kubernetes", slug: "kubernetes", color: "326CE5" },
+    { name: "Redis", slug: "redis", color: "FF4438" },
     { name: "Apache Hadoop", slug: "apachehadoop", color: "66CCFF" },
     { name: "AWS", slug: "amazonwebservices", color: "FF9900" },
     { name: "Tailwind", slug: "tailwindcss", color: "06B6D4" },
@@ -66,6 +68,15 @@ const EXPERIENCE = [
 ];
 
 const PROJECTS = [
+  {
+    title: "Real-Time Chat Server",
+    desc: "Horizontally-scalable, real-time chat backend in Spring Boot (Java 21) with STOMP over WebSockets, JWT auth (BCrypt, role-based access), and PostgreSQL via JPA/Flyway. Scaled out statelessly using Redis pub/sub for cross-instance messaging, presence tracking, and rate limiting. Containerized with multi-stage Docker builds behind an Nginx load balancer, deployed to Kubernetes (minikube) with self-healing and autoscaling, plus AWS fundamentals (ECR, ECS, IAM, Lambda, CloudWatch) practiced via LocalStack.",
+    tags: ["Spring Boot", "WebSockets", "Redis", "Kubernetes", "Docker"],
+    github: "https://github.com/kwooding/SpringBoot_Chat",
+    demo: "",
+    logo: { slug: "kubernetes", color: "326CE5" },
+    grad: "linear-gradient(135deg, #0d1a33, #16233f)",
+  },
   {
     title: "Swim Training SaaS Platform",
     desc: "Full-stack training platform with a React (Vite, Tailwind) frontend, Spring Boot (Java 21) REST API, MongoDB, and JWT auth via Spring Security. Containerized with multi-stage Docker builds and deployed via CI/CD on Render + MongoDB Atlas.",
